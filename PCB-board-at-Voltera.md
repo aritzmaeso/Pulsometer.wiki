@@ -20,10 +20,18 @@ Open the Voltera's program and choose the circuit you wanted to print.
 
 - First, get it the **Flex Conductor** out of the refrigerator. 
 - Then, you need to place the position of the circuit correctly so that it does not protrude form the board. 
-- The voltera need to calibrate with a **magnetic head clamping** the position with its integrated sensors X, Y and Z point by point. 
+- The voltera need to calibrate with a **magnetic head clamp** the position with its integrated sensors X, Y and Z point by point. 
 - When all the calibration its right, swap the magnetic head clamp for a **magnetic dispenser**. You need to add the Flex Conductor removed previously. 
 - The Voltera will start printing the circuit. 
 - When this is finished, take of the board, flip it 180º and press **Bake**.
+
+#### 3rd step: Solder the components. 
+
+Once the circuit is correctly printed, it is time to solder on the components. So firstly, get it the **Solder Paste** out of the refrigerator. 
+- Remove the magnetic dispenser and place again the magnetic head clamp to calibrate the circuit. 
+- Once the calibration is done, change the magnetic clamp for a magnetic dispenser adding the Solder Paste.  
+- After the machine has put the Solder Paste on the circuit, place al the components needed. 
+- When you finished placing all of them, press **Bake** to dry the paste on the components. 
 
 
 
