@@ -1,6 +1,5 @@
-## Step by step
 
-Now that the explanation of the general context it is done, we are going to start step by step. 
+We are going to start step by step explaining how to upload a program to the ATtiny85.
 
 ### 1st step: Burn the microcontroller
 
