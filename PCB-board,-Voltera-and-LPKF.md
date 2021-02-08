@@ -17,7 +17,11 @@ Once we have the circuit done, we pass it from **CircuitCAM** program to be able
 
 Our pulsometer is shaped like a watch, so to achive that, it is necessary to use a transparent thin plastic to be able to fold it easily. 
 
-**ARGAZKIA PLASTIKO**
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Board%20with%20plastic.jpg">
+</p>
+
+<p align="center">Transparent thin plastic
 
 #### 1st step: Prepare the board
 
