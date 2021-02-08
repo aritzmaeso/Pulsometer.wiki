@@ -33,7 +33,7 @@ Open the Voltera's program and choose the circuit you wanted to print.
 
 - First, get it the **Flex Conductor** out of the refrigerator. 
 <p align="center">
-  <img width="300" height="600" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Flex%20conductor.jpg">
+  <img width="300" height="500" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Flex%20conductor.jpg">
 </p>
 
 <p align="center">Conductive Paste
