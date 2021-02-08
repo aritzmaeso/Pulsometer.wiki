@@ -2,7 +2,7 @@ Moving on to the PCB, we use a **Voltera** to print the circuit.
 
 To start, looking at the circuit we have done on the protoboard, we will create the circuit on the Proteus program. 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Captura.PNG">
+  <img width="460" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Captura.PNG">
 </p>
 
 <p align="center"> PCB circuit
