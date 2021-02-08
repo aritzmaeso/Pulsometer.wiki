@@ -33,6 +33,8 @@ Once the circuit is correctly printed, it is time to solder on the components. S
 - After the machine has put the Solder Paste on the circuit, place al the components needed. 
 - When you finished placing all of them, press **Bake** to dry the paste on the components. 
 
+Even so, the Voltera tells you step by step how to do it. 
+
 
 
 
