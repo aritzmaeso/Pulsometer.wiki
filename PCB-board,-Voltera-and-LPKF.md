@@ -17,22 +17,27 @@ Once we have the circuit done, we pass it from **CircuitCAM** program to be able
 
 Our pulsometer is shaped like a watch, so to achive that, it is necessary to use a transparent thin plastic to be able to fold it easily. 
 
+#### 1st step: Prepare the board
+
+As the plastic is very thin, it is necessary to stick on a green board to print in a good way. 
 <p align="center">
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Board%20with%20plastic.jpg">
 </p>
 
 <p align="center">Transparent thin plastic
 
-#### 1st step: Prepare the board
-
-As the plastic is very thin, it is necessary to stick on a green board to print in a good way. 
-*ARGAZKIA*
 
 #### 2nd step: Voltera
 
 Open the Voltera's program and choose the circuit you wanted to print. 
 
 - First, get it the **Flex Conductor** out of the refrigerator. 
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Flex%20conductor.jpg">
+</p>
+
+<p align="center">Conductive Paste
+
 - Then, you need to place the position of the circuit correctly so that it does not protrude form the board. 
 - The voltera need to calibrate with a **magnetic head clamp** the position with its integrated sensors X, Y and Z point by point. 
 - When all the calibration its right, swap the magnetic head clamp for a **magnetic dispenser**. You need to add the Flex Conductor removed previously. 
