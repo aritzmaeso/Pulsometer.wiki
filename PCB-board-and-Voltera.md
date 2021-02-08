@@ -35,6 +35,7 @@ Once the circuit is correctly printed, it is time to solder on the components. S
 
 Even so, the Voltera tells you step by step how to do it. 
 
+In the beginning, we made all the circuit in the Voltera, but as it is a thin plastic it was difficult to handle. So at the end, we made one Board in the LPKF and the other one in the Voltera. 
 
 
 
