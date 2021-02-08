@@ -25,7 +25,7 @@ Open the Voltera's program and choose the circuit you wanted to print.
 - The Voltera will start printing the circuit. 
 - When this is finished, take of the board, flip it 180º and press **Bake**.
 
-#### 3rd step: Solder the components. 
+#### 3rd step: Solder the components
 
 Once the circuit is correctly printed, it is time to solder on the components. So firstly, get it the **Solder Paste** out of the refrigerator. 
 - Remove the magnetic dispenser and place again the magnetic head clamp to calibrate the circuit. 
