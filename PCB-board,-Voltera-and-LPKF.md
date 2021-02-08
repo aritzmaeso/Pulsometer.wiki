@@ -8,7 +8,7 @@ To start, looking at the circuit we have done on the protoboard, we will create 
 <p align="center">PCB circuit for LPKF
 
 <p align="center">
-  <img width="600" height="350" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Captura2.PNG">
+  <img width="600" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Captura2.PNG">
 </p>
 
 <p align="center">PCB circuit for Voltera
