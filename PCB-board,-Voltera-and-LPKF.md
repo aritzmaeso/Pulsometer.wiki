@@ -5,7 +5,8 @@ To start, looking at the circuit we have done on the protoboard, we will create 
   <img width="460" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Captura.PNG">
 </p>
 
-<p align="center"> PCB circuit
+<p align="center">PCB circuit
+
 Once we have the circuit done, we pass it from **CircuitCAM** program to be able to print it on the Voltera. 
 
 Our pulsometer is shaped like a watch, so to achive that, it is necessary to use a transparent thin plastic to be able to fold it easily. 
