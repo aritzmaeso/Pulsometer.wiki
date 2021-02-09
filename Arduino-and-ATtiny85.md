@@ -4,7 +4,14 @@ We are going to start step by step explaining how to upload a program to the ATt
 
 As Attiny85 is a microcontroller, it is necessary an Arduino Uno for the program.
 Here it is the datasheet with the connections of the chip. 
-https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ATtiny45-85.png
+<p align="center">
+  <img width="500" height="500" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ATtiny45-85.png
+">
+</p>
+
+<p align="center">ATtiny85 pins
+
+
 
 For the programation you have to put the **Arduino Uno in mode ISP**. 
 File->Examples->ArduinoISP and load it. 
