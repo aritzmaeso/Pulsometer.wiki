@@ -18,7 +18,7 @@ Once we have the circuit done, we pass it from **CircuitCAM** program to be able
 Our pulsometer is shaped like a watch, so to achive that, it is necessary to use a transparent thin plastic to be able to fold it easily. 
 
 <p align="center">
-  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Thin%20plastic%20(3).jpg">
+  <img width="400" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Thin%20plastic%20(3).jpg">
 </p>
 
 <p align="center">Transparent thin plastic
@@ -49,6 +49,12 @@ Open the Voltera's program and choose the circuit you wanted to print.
 - When all the calibration its right, swap the magnetic head clamp for a **magnetic dispenser**. You need to add the Flex Conductor removed previously. 
 - The Voltera will start printing the circuit. 
 - When this is finished, take of the board, flip it 180º and press **Bake**.
+
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Heating.jpg">
+</p>
+
+<p align="center">Heating the circuit 
 
 #### 3rd step: Solder the components
 
