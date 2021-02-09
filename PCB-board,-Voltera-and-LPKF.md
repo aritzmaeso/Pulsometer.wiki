@@ -1,4 +1,11 @@
 Moving on to the PCB, we use a **Voltera** to print the circuit. 
+<p align="center">
+  <img width="600" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/voltera.jpg">
+</p>
+
+<p align="center">Voltera
+
+
 
 To start, looking at the circuit we have done on the protoboard, we will create the circuit on the Proteus program. 
 <p align="center">
@@ -45,7 +52,13 @@ Open the Voltera's program and choose the circuit you wanted to print.
 <p align="center">Conductive Paste
 
 - Then, you need to place the position of the circuit correctly so that it does not protrude form the board. 
-- The voltera need to calibrate with a **magnetic head clamp** the position with its integrated sensors X, Y and Z point by point. 
+- The voltera need to calibrate with a **magnetic head clamp** the position with its integrated sensors X, Y and Z point by point.
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/X%2CY%20and%20Z%20sensors.jpg">
+</p>
+
+<p align="center">The sensors 
+
 - When all the calibration its right, swap the magnetic head clamp for a **magnetic dispenser**. You need to add the Flex Conductor removed previously. 
 - The Voltera will start printing the circuit. 
 - When this is finished, take of the board, flip it 180º and press **Bake**.
@@ -63,10 +76,22 @@ Once the circuit is correctly printed, it is time to solder on the components. S
 - Once the calibration is done, change the magnetic clamp for a magnetic dispenser adding the Solder Paste.  
 - After the machine has put the Solder Paste on the circuit, place al the components needed. 
 - When you finished placing all of them, press **Bake** to dry the paste on the components. 
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/PCB%20done.jpg">
+</p>
+
+<p align="center">Circuit with the solder paste
+
 
 Even so, the Voltera tells you step by step how to do it. 
 
 In the beginning, we made all the circuit in the Voltera, but as it is a thin plastic it was difficult to handle. So at the end, we made one Board in the LPKF and the other one in the Voltera. 
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/PCB%20done.jpg">
+</p>
+
+<p align="center">Circuit with the solder paste
+
 
 
 
