@@ -61,7 +61,7 @@ Open the Voltera's program and choose the circuit you wanted to print.
 
 - When all the calibration its right, swap the magnetic head clamp for a **magnetic dispenser**. You need to add the Flex Conductor removed previously.
 <p align="center">
-  <img width="300" height="600" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Magnetic%20dispenser.jpg ">
+  <img width="300" height="450" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Magnetic%20dispenser.jpg ">
 </p>
 
 <p align="center">Magnetic dispneser with the ink
