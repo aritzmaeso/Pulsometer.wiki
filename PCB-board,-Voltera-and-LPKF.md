@@ -17,6 +17,12 @@ Once we have the circuit done, we pass it from **CircuitCAM** program to be able
 
 Our pulsometer is shaped like a watch, so to achive that, it is necessary to use a transparent thin plastic to be able to fold it easily. 
 
+<p align="center">
+  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Thin%20plastic%20(3).jpg">
+</p>
+
+<p align="center">Transparent thin plastic
+
 #### 1st step: Prepare the board
 
 As the plastic is very thin, it is necessary to stick on a green board to print in a good way. 
@@ -24,7 +30,7 @@ As the plastic is very thin, it is necessary to stick on a green board to print 
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Board%20with%20plastic.jpg">
 </p>
 
-<p align="center">Transparent thin plastic
+<p align="center">Thin plastic on board
 
 
 #### 2nd step: Voltera
