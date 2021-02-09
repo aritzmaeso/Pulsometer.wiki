@@ -35,7 +35,7 @@ We add a capacitor of 10uF between the RESET and GND of the Arduino. This is don
 Now, return to the Arduino IDE on Tools->Processor: "ATtiny85" and choose 8MHz (internal) on Tools->Clock.
 <p align="center">ATtiny85 Conexions
 <p align="center">
-  <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/8mhz.png
+  <img width="400" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/8mhz.png
 ">
 </p>
 
@@ -43,7 +43,11 @@ Now, return to the Arduino IDE on Tools->Processor: "ATtiny85" and choose 8MHz (
 
 
 It is important to take into account to have the Arduino as ISP. Tools->Programmer: Arduino as ISP. Have a look again to the other tools, maybe the clock is changed to 1MHz, so put it again in 8MHz.
-**ARGAZKIA**
+<p align="center">
+  <img width="400" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ArduinoISP.png">
+</p>
+
+<p align="center">8MHz
 
 To finish, Tools->Burn Bootloader; to burn the chip. This is only done once for each chip. 
 **ARGAZKIA**
