@@ -20,12 +20,12 @@ Once we have this done, as the Arduino IDE do not support Attiny85 it is needed 
 
 Then, we are going to use the libraries that are mentioned in the beginning. Tools->Panel->ATtiny. So now we will start programming the Attiny85 with Arduino Uno as you can see in the image.
 <p align="center">
-  <img width="600" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Arduino%20conexions.png">
+  <img width="400" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Arduino%20conexions.png">
 </p>
 
 <p align="center">ATtiny85 Conexions
 <p align="center">
-  <img width="600" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Conexions%20ATtiny85.jpg">
+  <img width="400" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Conexions%20ATtiny85.jpg">
 </p>
 
 <p align="center">ATtiny85 connected to Arduino
