@@ -19,7 +19,17 @@ File->Examples->ArduinoISP and load it.
 Once we have this done, as the Arduino IDE do not support Attiny85 it is needed to develop board. Open File->Preferences->Additional Boards Manager URL; you need to add this URL: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
 
 Then, we are going to use the libraries that are mentioned in the beginning. Tools->Panel->ATtiny. So now we will start programming the Attiny85 with Arduino Uno as you can see in the image.
-**ARGAZKIA konexiokin** We add a capacitor of 10uF between the RESET and GND of the Arduino. This is done so that it does not restart when we upload to the ATtiny85. 
+<p align="center">
+  <img width="600" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Arduino%20conexions.png">
+</p>
+
+<p align="center">ATtiny85 Conexions
+<p align="center">
+  <img width="600" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Conexions%20ATtiny85.jpg">
+</p>
+
+<p align="center">ATtiny85 connected to Arduino
+We add a capacitor of 10uF between the RESET and GND of the Arduino. This is done so that it does not restart when we upload to the ATtiny85. 
 
 Now, return to the Arduino IDE on Tools->Processor: "ATtiny85" and choose 8MHz (internal) on Tools->Clock.
 **ARGAZKIA**
