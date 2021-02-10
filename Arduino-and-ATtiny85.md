@@ -33,7 +33,7 @@ Then, we are going to use the libraries that are mentioned in the beginning. Too
 We add a capacitor of 10uF between the RESET and GND of the Arduino. This is done so that it does not restart when we upload to the ATtiny85. 
 
 Now, return to the Arduino IDE on Tools->Processor: "ATtiny85" and choose 8MHz (internal) on Tools->Clock.
-<p align="center">ATtiny85 Conexions
+
 <p align="center">
   <img width="300" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/8mhz.png
 ">
