@@ -63,7 +63,7 @@ To check if all the steps are well done, open Examples->Basics->Blink and change
 
 <p align="center">Change the number
 
-If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see te program in operation. 
+If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see the program in operation. 
 <p align="center">
   <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Testing%20ATtiny85%20Blink_bb.png">
 </p>
@@ -87,21 +87,45 @@ When you have the libray:
  - Tools->Programmer->Arduino as ISP (ATtiny Core).
  
  **NOTE:** To upload a program to the ATtiny85, it is important not to have connected any other component. 
- **ARGAZKIA konektua attiny**
 
 Upload the program and check if in the message it is "Done uploading". 
 
 ### 3rd step: ****Modification of the program****
 
 This program is modified to our liking to see it on the dislpay. So you can put what suits you best. 
-**ARGAZKIA KAIXO...**
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ez%20du%20detek.png">
+</p>
+
+<p align="center">Our modifications
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/kaixo.PNG">
+</p>
+
+<p align="center">Our modifications
+
 
 When you have these modifications done, upload it as explained before. 
 
 ### 4th step: Connections. 
 
 Since the Attiny85 configurations are done, now we will connect the display and the MAX30102 to the microcontroller. 
-**ARGAZKIA DENA KONEKTUA*
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/20210209_124457.jpg">
+</p>
+
+<p align="center">All the connections
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/20210209_124457.jpg">
+</p>
+
+<p align="center">All the connections
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/attiny.jpeg">
+</p>
+
+<p align="center">All the connections
+
 
 Take it into account that the display we have used it is a SSD1306 128x64 OLED so if you have a display with other dimensions you will need to change the coordinates of the words you want to put. 
-**ARGAZKIA HITZEN KORDENADAK**
+
