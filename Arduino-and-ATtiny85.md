@@ -58,16 +58,14 @@ To finish, Tools->Burn Bootloader; to burn the chip. This is only done once for 
 
 To check if all the steps are well done, open Examples->Basics->Blink and change the number 13 to 0. 
 <p align="center">
-  <img width="300" height="200" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/0-13.png">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/0-13.png">
 </p>
-
 <p align="center">Change the number
 
 If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see the program in operation. 
 <p align="center">
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Testing%20ATtiny85%20Blink_bb.png">
 </p>
-
 <p align="center">Testing with a Led
 
 ### 2nd step: Upload our program
@@ -96,12 +94,10 @@ This program is modified to our liking to see it on the dislpay. So you can put 
 <p align="center">
   <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ez%20du%20detek.png">
 </p>
-
 <p align="center">Our modifications
 <p align="center">
   <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/kaixo.PNG">
 </p>
-
 <p align="center">Our modifications
 
 
@@ -111,15 +107,13 @@ When you have these modifications done, upload it as explained before.
 
 Since the Attiny85 configurations are done, now we will connect the display and the MAX30102 to the microcontroller. 
 <p align="center">
-  <img width="400" height="600" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/20210209_124457.jpg">
+  <img width="400" height="500" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/20210209_124457.jpg">
 </p>
-
 <p align="center">All the connections
 
 <p align="center">
-  <img width="600" height="500" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/attiny.jpeg">
+  <img width="700" height="5400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/attiny.jpeg">
 </p>
-
 <p align="center">All the connections
 
 
