@@ -112,7 +112,7 @@ Since the Attiny85 configurations are done, now we will connect the display and 
 <p align="center">All the connections
 
 <p align="center">
-  <img width="700" height="5400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/attiny.jpeg">
+  <img width="700" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/attiny.jpeg">
 </p>
 <p align="center">All the connections
 
