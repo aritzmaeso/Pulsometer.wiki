@@ -57,7 +57,18 @@ To finish, Tools->Burn Bootloader; to burn the chip. This is only done once for 
 <p align="center">Burn
 
 To check if all the steps are well done, open Examples->Basics->Blink and change the number 13 to 0. 
-**ARGAZKIA** If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see te program in operation. **ARGAZKIA** 
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/0-13.png">
+</p>
+
+<p align="center">Change the number
+
+If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see te program in operation. 
+<p align="center">
+  <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Testing%20ATtiny85%20Blink_bb.png">
+</p>
+
+<p align="center">Testing with a Led
 
 ### 2nd step: Upload our program
 
