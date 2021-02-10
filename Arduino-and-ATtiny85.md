@@ -9,7 +9,7 @@ Here it is the datasheet with the connections of the chip.
 ">
 </p>
 
-<p align="center">ATtiny85 pins
+<p align="center">5. ATtiny85 pins
 
 
 
@@ -23,12 +23,12 @@ Then, we are going to use the libraries that are mentioned in the beginning. Too
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Arduino%20conexions.png">
 </p>
 
-<p align="center">ATtiny85 Conexions
+<p align="center">6. ATtiny85 Conexions
 <p align="center">
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Conexions%20ATtiny85.jpg">
 </p>
 
-<p align="center">ATtiny85 connected to Arduino
+<p align="center">7. ATtiny85 connected to Arduino
 
 We add a capacitor of 10uF between the RESET and GND of the Arduino. This is done so that it does not restart when we upload to the ATtiny85. 
 
@@ -39,7 +39,7 @@ Now, return to the Arduino IDE on Tools->Processor: "ATtiny85" and choose 8MHz (
 ">
 </p>
 
-<p align="center">8MHz
+<p align="center">8. 8MHz
 
 
 It is important to take into account to have the Arduino as ISP. Tools->Programmer: Arduino as ISP. Have a look again to the other tools, maybe the clock is changed to 1MHz, so put it again in 8MHz.
@@ -47,26 +47,26 @@ It is important to take into account to have the Arduino as ISP. Tools->Programm
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ArduinoISP.png">
 </p>
 
-<p align="center">Arduino as ISP
+<p align="center">9. Arduino as ISP
 
 To finish, Tools->Burn Bootloader; to burn the chip. This is only done once for each chip. 
 <p align="center">
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/quemar.png">
 </p>
 
-<p align="center">Burn
+<p align="center">10. Burn
 
 To check if all the steps are well done, open Examples->Basics->Blink and change the number 13 to 0. 
 <p align="center">
   <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/0-13.png">
 </p>
-<p align="center">Change the number
+<p align="center">11. Change the number
 
 If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see the program in operation. 
 <p align="center">
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/Testing%20ATtiny85%20Blink_bb.png">
 </p>
-<p align="center">Testing with a Led
+<p align="center">12. Testing with a Led
 
 ### 2nd step: Upload our program
 
@@ -94,11 +94,11 @@ This program is modified to our liking to see it on the dislpay. So you can put 
 <p align="center">
   <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/ez%20du%20detek.png">
 </p>
-<p align="center">Our modifications
+<p align="center">13. Our modifications
 <p align="center">
   <img width="500" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/kaixo.PNG">
 </p>
-<p align="center">Our modifications
+<p align="center">14. Our modifications
 
 
 When you have these modifications done, upload it as explained before. 
@@ -109,12 +109,12 @@ Since the Attiny85 configurations are done, now we will connect the display and 
 <p align="center">
   <img width="400" height="500" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/20210209_124457.jpg">
 </p>
-<p align="center">All the connections
+<p align="center">15. All the connections
 
 <p align="center">
   <img width="700" height="400" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/attiny.jpeg">
 </p>
-<p align="center">All the connections
+<p align="center">16. All the connections
 
 
 Take it into account that the display we have used it is a SSD1306 128x64 OLED so if you have a display with other dimensions you will need to change the coordinates of the words you want to put. 
