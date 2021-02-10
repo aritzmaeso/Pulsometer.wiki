@@ -54,8 +54,7 @@ To finish, Tools->Burn Bootloader; to burn the chip. This is only done once for 
   <img width="400" height="300" src="https://github.com/aritzmaeso/Pulsometer/blob/main/Images/quemar.png">
 </p>
 
-<p align="center">Arduino as ISP
-
+<p align="center">Burn
 
 To check if all the steps are well done, open Examples->Basics->Blink and change the number 13 to 0. 
 **ARGAZKIA** If the program is uploaded correctly you will see "Done uploading". To see it physically, disconnect all the cables and connect them with a Led to see te program in operation. **ARGAZKIA** 
